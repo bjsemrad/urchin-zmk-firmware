@@ -77,7 +77,7 @@
 			label = "Sym.";
 			bindings = <
 			&kp N1          &kp N2 &kp N3   &kp N4     &kp N5	    &kp N6    &kp N7        &kp N8       &kp N9               &kp N0
-			&kp EXCLAMATION &kp AT &kp HASH &kp DOLLAR &kp PERCENT      &kp CARET &kp AMPERSAND &kp ASTERISK &kp LEFT_PARENTHESIS &kp RIGHT_PARENTHESIS
+			&mt LGUI EXCLAMATION &mt LALT AT &mt LSHIFT HASH &mt LCTRL DOLLAR &kp PERCENT      &kp CARET &mt LCTRL AMPERSAND &mt LSHIFT ASTERISK &mt LALT LEFT_PARENTHESIS &mt LGUI RIGHT_PARENTHESIS
 			&none           &none  &none    &none      &none 	    &none     &none         &none        &kp LEFT_BRACE       &kp RIGHT_BRACE
 							          &trans  &trans    &trans &mo NAV
 			>;
